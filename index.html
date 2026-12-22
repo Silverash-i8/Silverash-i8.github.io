@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdulrahman Elkordy — Engineering portfolio</title>
+<meta name="description" content="Mechatronics & Robotics Engineering student at the University of Leeds. Formula Student AI Technical Director. Embedded electronics, PCB design, control systems and autonomous vehicles.">
+<link rel="canonical" href="https://silverash-i8.github.io/"><meta property="og:url" content="https://silverash-i8.github.io/"><meta property="og:image" content="https://silverash-i8.github.io/media/vcu_reve_iso.jpg"><meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="website"><meta property="og:title" content="Abdulrahman Elkordy, engineering portfolio"><meta property="og:description" content="Vehicle control PCB, autonomous racing software, exoskeleton and robot arm projects by a Leeds mechatronics and robotics student.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b2a4a'/%3E%3Cpath d='M8 24 14 8h4l6 16h-4l-1-3h-6l-1 3zm6-6h4l-2-6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a1422);--ink:light-dark(#121212,#e9eef5);--mut:light-dark(#4a5563,#9fb0c4);--blue:#0b2a4a;--acc:#ff5a1f;--btn:#c9400c;--acct:light-dark(#b83a0a,#ff8a5c);--card:light-dark(#f3f6f9,#122236);--line:light-dark(#dde3ea,#24364d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.4vw,40px)}h3{font-size:20px}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff}
+nav .w{display:flex;gap:20px;align-items:center;min-height:56px;overflow-x:auto}
+nav b{font-family:"Space Grotesk";margin-right:auto;white-space:nowrap}
+nav .w>*{flex:none}
+nav a{text-decoration:none;white-space:nowrap;opacity:.85}nav a:hover,nav a:focus-visible{opacity:1;color:var(--acc)}
+header{background:var(--blue);color:#fff;padding:48px 0 64px}
+header .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+header p{color:#c9d6e6;font-size:17px;max-width:60ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;background:var(--btn);color:#fff;font-weight:600;text-decoration:none}
+.btn.o{background:transparent;border:1.5px solid #fff}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
+nav a:focus-visible,.btn:focus-visible{outline-color:#fff}
+.index{list-style:none;padding:0;margin:0 0 32px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:0 28px}
+.index a{display:flex;flex-direction:column;padding:12px 0;border-top:1px solid var(--line);text-decoration:none}
+.index a:hover b{color:var(--acct)}.index span{color:var(--mut);font-size:14px}
+.group{font-size:26px;margin:44px 0 18px}
+details{margin:.6em 0 1em}summary{cursor:pointer;font-weight:600;padding:6px 0}
+svg.dia{width:100%;height:auto}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+.lead{color:var(--mut);max-width:68ch;margin-bottom:28px}
+.feat{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;background:var(--card);border-radius:10px;padding:28px;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px}
+.card{background:var(--card);border-radius:10px;padding:22px;display:flex;flex-direction:column}
+.card p,.feat p{margin:.3em 0 .8em}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.tags span{font-size:13px;padding:3px 9px;border-radius:99px;border:1px solid var(--line);color:var(--mut)}
+.kpi{display:flex;flex-wrap:wrap;gap:18px;margin:12px 0}
+.kpi div{border-left:3px solid var(--acc);padding-left:10px}
+.kpi strong{display:block;font:700 26px/1.1 "Space Grotesk"}
+.kpi small{color:var(--mut);font-size:13px}
+ul.pts{padding-left:1.1em;margin:.4em 0}ul.pts li{margin:.25em 0}
+.meta{color:var(--mut);font-size:14px}
+.me{width:140px;height:140px;border-radius:50%;object-fit:cover;margin-bottom:18px}
+.media{display:grid;gap:14px;align-content:start}
+.media video,.media img{width:100%;height:auto;border-radius:8px;display:block;background:#111}
+.media img{background:#fff}
+#exoskeleton figure:first-child img{max-height:440px;object-fit:contain;background:#2e3440}
+.cap,figcaption{color:var(--mut);font-size:13px;margin:4px 0 0}
+figure{margin:0}
+.feat,.card{scroll-margin-top:72px}
+.cimg{width:calc(100% + 44px);margin:-22px -22px 14px;border-radius:10px 10px 0 0;display:block;aspect-ratio:16/10;object-fit:cover}
+.sub{margin:4px 0 10px}.sub img{width:100%;border-radius:8px;display:block}
+.xp{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 28px;padding:18px 0;border-top:1px solid var(--line)}
+.sk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:20px}
+.sk h3{font-size:16px;color:var(--acct)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 28px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mut)}
+.src{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start;margin-bottom:28px}
+.steps{padding-left:1.2em}.steps li{margin:.4em 0}
+.src img{width:100%;border-radius:8px;border:1px solid var(--line)}
+.fix{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin:8px 0 28px}
+.fix div{background:var(--card);border-radius:10px;padding:16px;border-top:3px solid var(--acc)}
+.fix p{margin:.4em 0 0;font-size:15px}
+@media(max-width:820px){.src{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mut)}}
+@media(max-width:600px){nav b{display:none}nav .w{gap:12px;justify-content:space-between;font-size:14px}.feat{padding:20px}.kpi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.kpi strong{font-size:22px}}
+footer{background:var(--blue);color:#fff;padding:56px 0}
+footer .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+@media(max-width:820px){header .w,.feat{grid-template-columns:minmax(0,1fr)}.xp{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<nav><div class="w"><b>Abdulrahman Elkordy</b><a href="#projects">Projects</a><a href="#sourcing">Sourcing</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+
+<header><div class="w">
+ <div>
+  <h1>Abdulrahman Elkordy</h1>
+  <p>Mechatronics &amp; Robotics Engineering student at the University of Leeds and Technical Director of the Leeds Formula Student AI team. I design electronics, PCBs and control software for autonomous vehicles and medical robotics, and I like tracing a fault to its root cause.</p>
+  <p class="meta" style="color:#9fb3cc">Leeds, UK · BEng, predicted First, graduating July 2027 · Open to graduate roles in the UK, Europe and the Middle East</p>
+  <div class="cta"><a class="btn" href="#projects">See projects</a><a class="btn o" href="https://www.linkedin.com/in/abdulrahman-elkordy-b95928261/">LinkedIn</a></div>
+ </div>
+ <svg class="dia" viewBox="0 0 560 360" role="img" aria-label="Block diagram of the FS-AI autonomous car: ZED 2i camera and VLP-16 lidar feed a Jetson AGX Orin running ROS 2, which talks over CAN to an STM32 vehicle control unit on a custom 4-layer shield PCB, which drives steering, drive and braking.">
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ff5a1f"/></marker></defs>
+  <g fill="none" stroke="#3a5b82" stroke-width="1"><path d="M0 40h560M0 120h560M0 200h560M0 280h560M80 0v360M200 0v360M320 0v360M440 0v360" opacity=".35"/></g>
+  <g font-family="Space Grotesk,sans-serif" font-size="14" fill="#fff">
+   <rect x="20" y="40" width="130" height="56" rx="6" fill="#163d66" stroke="#5f86b3"/><text x="85" y="66" text-anchor="middle">ZED 2i</text><text x="85" y="84" text-anchor="middle" font-size="11" fill="#a9c1dc">stereo camera</text>
+   <rect x="20" y="130" width="130" height="56" rx="6" fill="#163d66" stroke="#5f86b3"/><text x="85" y="156" text-anchor="middle">VLP-16</text><text x="85" y="174" text-anchor="middle" font-size="11" fill="#a9c1dc">lidar</text>
+   <rect x="215" y="62" width="150" height="104" rx="8" fill="#1d4f84" stroke="#8fb3dc"/><text x="290" y="100" text-anchor="middle" font-size="16">Jetson AGX Orin</text><text x="290" y="122" text-anchor="middle" font-size="12" fill="#c9d6e6">ROS 2 · perception</text><text x="290" y="140" text-anchor="middle" font-size="12" fill="#c9d6e6">planning</text>
+   <rect x="215" y="230" width="150" height="100" rx="8" fill="#c9400c"/><text x="290" y="266" text-anchor="middle" font-size="16">STM32 VCU</text><text x="290" y="288" text-anchor="middle" font-size="12">4-layer shield PCB</text><text x="290" y="306" text-anchor="middle" font-size="12">Rev E · NUCLEO-G474RE</text>
+   <rect x="420" y="200" width="125" height="40" rx="6" fill="#163d66" stroke="#5f86b3"/><text x="482" y="225" text-anchor="middle" font-size="13">Steering</text>
+   <rect x="420" y="250" width="125" height="40" rx="6" fill="#163d66" stroke="#5f86b3"/><text x="482" y="275" text-anchor="middle" font-size="13">Drive</text>
+   <rect x="420" y="300" width="125" height="40" rx="6" fill="#163d66" stroke="#5f86b3"/><text x="482" y="325" text-anchor="middle" font-size="13">Braking</text>
+   <text x="300" y="203" font-size="12" fill="#ffb08f">CAN bus</text>
+  </g>
+  <g stroke="#ff5a1f" stroke-width="2" fill="none" marker-end="url(#ar)"><path d="M150 68h62"/><path d="M150 158h30v-30h32"/><path d="M290 166v61"/><path d="M365 280h20v-60h32"/><path d="M385 270h32"/><path d="M385 280v40h32"/></g>
+  <text x="20" y="22" font-family="Inter,sans-serif" font-size="12" fill="#9fb3cc">FS-AI half-scale autonomous car · system I lead</text>
+ </svg>
+</div></header>
+
+<section id="projects"><div class="w">
+ <h2>Projects</h2>
+ <p class="lead">Work from Formula Student, my final-year project and my degree. Each project says whether its results come from simulation, analysis or real hardware.</p>
+ <ul class="index"><li><a href="#fs-ai"><b>FS-AI autonomy software</b><span>4 to 10 clean laps in simulation</span></a></li><li><a href="#vcu"><b>Vehicle control unit PCB</b><span>Working on the car</span></a></li><li><a href="#exoskeleton"><b>Self-aligning exoskeleton knee</b><span>Final-year project</span></a></li><li><a href="#robot-arm"><b>Self-calibrating robot arm</b><span>49 of 49 targets in simulation</span></a></li><li><a href="#audio"><b>Audio visualiser PCB</b><span>Built and bench-tested</span></a></li><li><a href="#catapult"><b>Catapult buggy</b><span>2nd place in cohort</span></a></li></ul>
+
+ <article class="feat" id="fs-ai">
+  <div>
+   <h3>Formula Student AI: 10 clean laps in simulation</h3>
+   <p class="meta">Technical Director, Leeds Gryphon Racing · autonomy software, Oct – Nov 2026 · competing at Silverstone, May 2027</p>
+   <p>The team's ROS 2 autonomy stack (YOLO + lidar perception, GPU FastSLAM, path planning, MPPI control) did not drive end to end. I got it running in Gazebo, made the simulated car realistic, then debugged it until the car completed all five Formula Student driverless events.</p>
+   <div class="kpi"><div><strong>4 → 10</strong><small>laps completed</small></div><div><strong>7 of 7</strong><small>10-lap runs finished, 0 cones touched</small></div><div><strong>36 → 0</strong><small>cone contacts per 2 laps, hardest track</small></div><div><strong>113 → 10</strong><small>map landmarks more than 1 m wrong</small></div></div>
+   <ul class="pts">
+    <li><b>Found why the car stopped after 4 laps.</b> The team's CUDA FastSLAM library read a zeroed vector in its EKF landmark update, so the bearing error was thrown away and the map drifted further every lap. I fixed it, along with colour-blind data association, a heading average that could flip by 180° and a GPU buffer overflow, and merged the fixes upstream.</li>
+    <li><b>Removed the cone contacts at their root.</b> The controller checked one point instead of the whole car, the planner assumed cones the sensors never see in the hairpin, and unconfirmed landmarks bent the path.</li>
+    <li><b>Proved each change.</b> I scored every run against simulator ground truth, A/B-tested options and bisected a regression. The work merged on 15 Nov 2026 as a 66-commit pull request after four review rounds.</li>
+   </ul>
+   <details><summary>How I made the simulation realistic</summary>
+    <p>Torque drivetrain, tyre grip, wheel and IMU odometry with no ground truth fed to the car, real VLP-16 lidar resolution, and cones that can be knocked over.</p>
+   </details>
+   <p class="meta">Simulation only; not yet run on the real car.</p>
+   <div class="tags"><span>ROS 2</span><span>Python</span><span>C++</span><span>CUDA</span><span>FastSLAM / EKF</span><span>MPPI</span><span>Gazebo</span><span>YOLO</span></div>
+  </div>
+  <div class="media">
+   <video src="media/fsai_mppi_track_1_lap.mp4" poster="media/fsai_poster.jpg" controls muted playsinline preload="none" aria-label="One autonomous lap of the team's test track in simulation, with live map, planned path and camera detections"></video>
+   <p class="cap">One lap of the team's 372 m test track with no driver and no prior map: 62.3 s from a standing start, 0 cones touched. Gazebo, recorded at simulation time.</p>
+   <figure><img src="media/mppi_track_contacts_per_fix.png" alt="Bar chart: cone contacts per two-lap run fall from 36 before the fixes to 0 after the controller, planner and SLAM fixes" loading="lazy"><figcaption>Cone contacts per two-lap run as each fix was added.</figcaption></figure>
+   <figure><img src="media/hairpin_planner_before_after.png" alt="Hairpin planner before and after: the planned path moves from 0.04 m to 1.16 m away from the unseen inner cones" loading="lazy"><figcaption>Hairpin fix on the same recorded map: path clearance to unseen cones 0.04 m → 1.16 m.</figcaption></figure>
+  </div>
+ </article>
+
+ <article class="feat" id="vcu">
+  <div>
+   <h3>Vehicle control unit: 4-layer STM32 shield PCB</h3>
+   <p class="meta">Leeds Gryphon Racing FS-AI · hardware design and manufacture, Rev A to Rev E, 12–20 Oct 2026 · <b>built, tested and working on the car</b></p>
+   <p>A shield that turns an ST NUCLEO-G474RE into the car's control unit. It takes speed and steering requests from the Jetson over CAN and commands two hub-motor controllers and the steering actuator. The key safety functions are physical circuits, so they do not depend on software.</p>
+   <div class="kpi"><div><strong>4 layers</strong><small>116.0 × 53.4 mm</small></div><div><strong>136</strong><small>components, 97 nets</small></div><div><strong>5</strong><small>revisions in nine days</small></div><div><strong>0</strong><small>DRC and ERC errors (KiCad 9)</small></div></div>
+   <ul class="pts">
+    <li><b>Fails safe.</b> A hard-wired E-stop and BMS shutdown loop feeds the main contactor and precharge relays through a charge-pump watchdog, so a software hang drops both. Brakes default on and throttle is 0 V on reset.</li>
+    <li><b>Protected and isolated.</b> 12 V input with PTC, reverse-polarity Schottky and TVS, a 5 V buck, and a galvanically isolated USB-C link so a laptop can read telemetry safely.</li>
+    <li><b>Documented for the next engineer.</b> A 130-page reference covers every block, net and component, plus bring-up, test and known limitations.</li>
+   </ul>
+   <details><summary>Other blocks on the board</summary>
+    <p>CAN 2.0/FD, Hall-sensor feedback, an I²C expander for the operator panel, an AS5600 steering-angle port, and battery voltage and current sensing.</p>
+   </details>
+   <p><a href="#sourcing">See the faults design review caught, and how I chose the parts</a></p>
+   <div class="tags"><span>KiCad 9</span><span>STM32</span><span>CAN FD</span><span>Safety circuits</span><span>JLCPCB assembly</span></div>
+  </div>
+  <div class="media"><figure><img src="media/vcu_reve_iso.jpg" alt="3D render of the Rev E VCU shield with its JST XH connectors fitted along the edges" loading="lazy"><figcaption>Rev E 3D render with the JST connectors fitted (KiCad).</figcaption></figure><figure><img src="media/vcu_reve_top.jpg" alt="Top view of the Rev E VCU shield showing silkscreen labels for the CAN bus, 5 V buck, precharge, shutdown loop and USB-C PC link" loading="lazy"><figcaption>Top view: functional blocks labelled on the silkscreen.</figcaption></figure></div>
+ </article>
+
+ <article class="feat" id="exoskeleton">
+  <div>
+   <h3>Self-aligning knee for a rehabilitation exoskeleton</h3>
+   <p class="meta">Final-year project, 2026–27, in progress · supervised by Professor Abbas A. Dehghani-Sanij, Chair in Bio-Mechatronics and Medical Robotics</p>
+   <p>The human knee doesn't turn about a fixed axis, but most exoskeleton knees are a simple pin, so the cuffs drag along the skin. My design puts a powered hinge on two passive slides so it can follow the wearer's real knee. The project quantifies how much that cuts cuff shear, and what it costs in friction and mass.</p>
+   <div class="kpi"><div><strong>23.1 mm</strong><small>pin mismatch at 90°, even when perfectly placed</small></div><div><strong>~90%</strong><small>lower peak cuff shear over a stride (analysis)</small></div><div><strong>&lt;0.3 mm</strong><small>knee model error vs 2 mm target</small></div></div>
+   <ul class="pts">
+    <li><b>Chose the concept on evidence.</b> I compared seven knee concepts in simulation and concept CAD. The self-aligning joint had the lowest strap shear (0.48 N against 10.2 N for a pin, across 30 virtual knees). A floating four-bar scored higher in my weighted study, but it carried too many unknowns to deliver, so I went with the self-aligning joint.</li>
+    <li><b>Checked the primary source.</b> I verified the knee model against the original Walker, Rovick and Robertson (1988) paper and corrected a sign convention that a later paper had printed.</li>
+    <li><b>Tested the biggest risk first.</b> A friction analysis showed the joint only works with ball linear guides. Plain bearings stick, and it then behaves like a pin.</li>
+   </ul>
+   <details><summary>Analysis and requirements</summary>
+    <p>I derived a closed-form expression for pin-joint mismatch and checked it against a frame-by-frame calculation. A perfectly placed pin puts about 32 N on the cuff at 90° flexion. With a 10 mm fitting error in the earlier exploratory model, peak strap shear was 24.6 N for a pin and 1.03 N for the self-aligning joint.</p>
+    <p>A gait-data pipeline over 123 walking trials (Fukuchi et al. 2018) sets a 100 N·m design knee moment, and a 27-item specification sets the requirements. An early Simscape study led me to add balance springs that carry the weight of the floating stage.</p>
+   </details>
+   <p class="meta">Simulation-based, with concept CAD and no physical prototype. The full Simscape model, final SolidWorks CAD and impedance controller come next.</p>
+   <div class="tags"><span>Medical robotics</span><span>Mechanism design</span><span>MATLAB</span><span>Simscape Multibody</span><span>Python</span><span>Fusion</span><span>SolidWorks</span></div>
+  </div>
+  <div class="media">
+   <figure><img src="media/exo/01_cad_full_exoskeleton_front.jpg" alt="Concept CAD of a full two-leg lower-limb exoskeleton with self-aligning knee joints, waist belt and foot units" loading="lazy"><figcaption>Concept design of the full lower-limb exoskeleton (Autodesk Fusion).</figcaption></figure>
+   <figure><img src="media/exo/07_cad_knee_balance_springs_annotated.jpg" alt="Close-up of the self-aligning knee: hinge and motor on two slides, with two balance springs annotated" loading="lazy"><figcaption>The knee: a powered hinge on two passive slides, with balance springs carrying the stage's weight.</figcaption></figure>
+   <figure><img src="media/exo/24_friction_feasibility.jpg" alt="Charts of leftover cuff force against hinge torque by bearing type, and cuff shear over a stride for pin versus self-aligning joint" loading="lazy"><figcaption>Friction feasibility: with ball guides the self-aligning joint stays about 90% below the pin over a stride.</figcaption></figure>
+  </div>
+ </article>
+
+ 
+
+ <article class="feat" id="robot-arm">
+  <div>
+   <h3>Vision-guided, self-calibrating robot arm</h3>
+   <p class="meta">Robotic Manipulators individual project, Nov – Dec 2026 · submitted; live demo on the real arm 16 Jan 2027</p>
+   <p>A 4-joint arm with a wrist camera has 3 minutes to find up to five coloured discs and tap each one in a given order, without knocking anything over. Nobody tells it where the discs are. I designed the system, developed it in a MuJoCo digital twin, then ran it on the real arm.</p>
+   <div class="kpi"><div><strong>49 / 49</strong><small>discs touched on 12 unseen layouts (simulation)</small></div><div><strong>44 / 49</strong><small>of those within the 3 mm full-mark limit</small></div><div><strong>2.6 → 0.2 mm</strong><small>held-out arm-fit error after calibration (twin)</small></div></div>
+   <ul class="pts">
+    <li><b>Calibrates itself.</b> Before the clock starts, the arm fits 12 parameters of its own geometry from photos of a printed mat. It fits on half the photos and only uses the result if the error on the other half goes down.</li>
+    <li><b>Confirms before it moves.</b> A 14-pose scan turns every marker sighting into a 3-D position, and a disc only counts once two sightings agree within 5 mm. Every path is checked for reachability first.</li>
+    <li><b>Debugged from simulation to reality.</b> Every touch on the real arm landed about 10 mm low. I traced that to droop the joint encoders can't see, reproduced it in the simulator and corrected it with a height offset.</li>
+   </ul>
+   <details><summary>Contact detection and motion</summary>
+    <p>The arm travels on a safe circle inside the stands' feet, then drives straight out to each disc. In simulation it detects contact without a force sensor, by estimating fingertip force from servo torques through the Jacobian. That was less reliable on the real servos, so the real arm presses a fixed distance.</p>
+   </details>
+   <p class="meta">On the real arm it touched the right discs on every run, and after the correction they landed on the markers by eye; measuring that accuracy is next. The module provided the simulator, marker detector and scorer.</p>
+   <div class="tags"><span>Python</span><span>Kinematics</span><span>OpenCV / ArUco</span><span>Camera calibration</span><span>Least squares</span><span>MuJoCo</span><span>Path planning</span></div>
+  </div>
+  <div class="media">
+   <video src="media/arm/arm_sim.mp4" poster="media/arm/arm_sim_poster.jpg" controls muted playsinline preload="none" aria-label="Simulation run: wrist camera view on the left, arm scanning and touching discs on the right"></video>
+   <p class="cap">Digital-twin run: wrist camera (left) and scene (right). Recorded with an earlier version of the code.</p>
+   <figure><img src="media/arm/arm_architecture.png" alt="Block diagram: setup phase of mat photos, lens fit, camera mount, arm fit and scan planning; timed run phase of scan, fuse sightings, plan touches, safe-circle approach and slow press with contact stop" loading="lazy"><figcaption>System architecture: calibration before the clock, then scan, fuse and touch.</figcaption></figure>
+   <figure><img src="media/arm/arm_calibration.png" alt="Bar charts: held-out arm-fit error drops from 2.6 to 0.2 mm in the twin and 5.3 to 3.7 mm on the real arm; camera-mount disagreement falls from 36 mm and 8.4 degrees to 6.8 mm and 1.3 degrees" loading="lazy"><figcaption>Calibration results on held-out photos, twin and real arm.</figcaption></figure>
+  </div>
+ </article>
+
+ 
+
+ <div class="grid">
+  <article class="card" id="audio"><img class="cimg" src="media/audio/audio_vis_bench.jpg" alt="The finished audio visualiser board held on the lab bench, LEDs lit, with a signal generator, triple DC power supply and oscilloscope behind it" loading="lazy">
+   <h3>3-band audio visualiser PCB</h3>
+   <p>Designed and manufactured a two-layer KiCad 9.0 board that splits an audio signal into bass, mid and treble and lights an LED for each band. An input stage with a gain trim feeds three active filters (low-pass, band-pass and high-pass) built on an LM2902 quad op-amp. Diode envelope detectors then drive 2N3904 transistor LED stages.</p>
+   <p>The ±12 V dual-rail supply runs from AC input through a bridge rectifier, 470 µF reservoir capacitors and L7812 / L7912 linear regulators, with decoupling on every op-amp.</p>
+   <div class="kpi"><div><strong>&lt;50 mV</strong><small>supply ripple</small></div><div><strong>16</strong><small>test points for bring-up</small></div><div><strong>0</strong><small>DRC / ERC errors, 0 unrouted nets</small></div></div>
+   <figure class="sub"><img src="media/audio/audio_vis_3d.jpg" alt="3D render of the audio visualiser PCB" loading="lazy"><figcaption>KiCad 3D render of the same board.</figcaption></figure>
+   <p class="meta">Jan – Feb 2026 · built and tested on the bench with a signal generator and oscilloscope · <a href="media/audio/audio_vis_layout.jpg">see the copper layout</a></p>
+   <div class="tags"><span>KiCad 9</span><span>Sallen-Key filters</span><span>Linear PSU</span><span>Op-amps</span><span>PCB layout</span></div></article>
+  <article class="card" id="catapult"><img class="cimg" style="object-position:50% 35%" src="media/catapult/catapult_buggy.jpg" alt="The team's small wooden catapult buggy with a spring-loaded throwing arm, aluminium uprights and four wheels, in front of the target basket" loading="lazy">
+   <h3>Catapult buggy: 2nd place</h3>
+   <p>Team build for the Integrated Design and Manufacture module. The buggy had to launch a 5 g load into a basket from 1 m, 3 m and 5 m, and it hit all three. It was the lightest, smallest and simplest buggy in the cohort, and it took second place.</p>
+   <p>I did all of the CAD and the materials requisition, and I was the team's timekeeper and minute-taker.</p>
+   <figure class="sub"><video src="media/catapult/catapult_demo.mp4" poster="media/catapult/catapult_demo_poster.jpg" controls muted playsinline preload="none" style="width:100%;border-radius:8px;display:block;background:#111" aria-label="Demo of the catapult buggy launching its load at the basket"></video><figcaption>Demo launch (10 s).</figcaption></figure>
+   <p class="meta">Year 2, 2025–26 · team project</p>
+   <div class="tags"><span>CAD</span><span>Mechanical design</span><span>Manufacture</span><span>Teamwork</span></div></article>
+ </div>
+
+ <h3 class="group">Machine learning coursework</h3>
+ <article class="feat" id="neural-networks">
+  <div>
+   <h3>Neural networks for gas sensing and image classification</h3>
+   <p class="meta">Artificial intelligence coursework, Nov – Dec 2026 · PyTorch</p>
+   <p>Two studies: identifying six gases and their concentration from a 128-feature sensor array, and a controlled comparison of CNN designs on the STL-10 image set.</p>
+   <div class="kpi"><div><strong>99.47%</strong><small>gas classification test accuracy</small></div><div><strong>4.79 ppmv</strong><small>ethanol error (MAE) over a 600 ppmv range</small></div><div><strong>6</strong><small>CNN variants compared</small></div></div>
+   <ul class="pts">
+    <li><b>Picked the smaller network.</b> It tied the deeper one on validation with a third of the parameters, then misclassified only 11 of 2,087 test samples. The test set was used once.</li>
+    <li><b>Changed one thing at a time.</b> All six CNNs started from identical weights and batch order. The wider one won, at 58.31% on 8,000 test images; average pooling cost 6.3 points.</li>
+    <li><b>Explained the overfitting.</b> 96% of the 2.45 M parameters sat in the first linear layer.</li>
+   </ul>
+   <div class="tags"><span>PyTorch</span><span>CNNs</span><span>Regression</span><span>Model selection</span><span>Robustness testing</span></div>
+  </div>
+  <div class="media">
+   <figure><img src="media/nn/cw1_regression.jpg" alt="Three line charts of measured and predicted gas concentration for ethanol, ammonia and toluene across sorted test samples" loading="lazy"><figcaption>Measured vs predicted test concentrations for the three gases.</figcaption></figure>
+   <figure><img src="media/nn/cw2_predictions.jpg" alt="Grid of ten STL-10 test images: five correct predictions and five errors, such as a truck predicted as a dog" loading="lazy"><figcaption>STL-10: five correct and five incorrect test predictions.</figcaption></figure>
+   <figure><img src="media/nn/cw2_confusion.jpg" alt="Ten-class confusion matrix for the selected CNN, with car and truck most often confused" loading="lazy"><figcaption>Test confusion matrix: errors cluster within vehicles and within animals.</figcaption></figure>
+  </div>
+ </article>
+
+ <article class="feat" id="battery-ml">
+  <div>
+   <h3>EV battery thermal risk and precision agriculture</h3>
+   <p class="meta">Machine Learning project, Jan – Mar 2026 · Python, scikit-learn</p>
+   <p>I reduced 541,000 rows of NASA Li-ion charging data to seven physical features per cycle, compared four regression models for temperature rise, and built a detector that flags thermally risky cycles for a battery management system.</p>
+   <div class="kpi"><div><strong>168</strong><small>charging cycles analysed</small></div><div><strong>4</strong><small>regression models, cross-validated</small></div><div><strong>6</strong><small>crop classifiers compared</small></div></div>
+   <ul class="pts">
+    <li><b>Didn't trust the best-looking score.</b> SVR reached a test R² of 0.84, but 5-fold cross-validation showed it didn't generalise. I chose Random Forest, the only model with a positive cross-validated R², and reported why the single split misled.</li>
+    <li><b>Kept the detector explainable.</b> It uses a μ + 1.5σ rule on temperature rise, peak temperature and peak dT/dt, set conservatively because a missed thermal event costs more than a false alarm.</li>
+    <li><b>Predicted a dead end before training.</b> On 8,000 crop records, a discriminability analysis showed the features carried no class information, so every classifier would sit at the 9.09% chance level. They did.</li>
+   </ul>
+   <div class="tags"><span>Python</span><span>scikit-learn</span><span>Feature engineering</span><span>Cross-validation</span><span>K-Means</span><span>Random forest</span></div>
+  </div>
+  <div class="media">
+   <figure><img src="media/ml/fig_b6_risk_detection.jpg" alt="Charts of temperature rise and peak temperature per charging cycle with the risk threshold drawn and high-risk cycles marked in red" loading="lazy"><figcaption>High-risk cycle detection: cycles above the μ + 1.5σ threshold marked in red.</figcaption></figure>
+   <figure><img src="media/ml/fig_b4_regression_results.jpg" alt="Bar chart of R squared for four regression models and a scatter of actual versus predicted temperature rise for SVR" loading="lazy"><figcaption>Regression comparison on the held-out cycles.</figcaption></figure>
+   <figure><img src="media/ml/fig_a3_elbow_silhouette.jpg" alt="Elbow and silhouette plots for K from 2 to 12, with the silhouette score peaking at K equals 5" loading="lazy"><figcaption>Choosing five cropping zones: the elbow and silhouette score agree on K = 5.</figcaption></figure>
+  </div>
+ </article>
+</div></section>
+
+<section id="sourcing"><div class="w">
+ <h2>Component sourcing and selection</h2>
+ <p class="lead">For the FS-AI VCU shield I took every part from a functional requirement to a verified part number. The result is 115 placed parts across 39 BOM lines, plus a hand-solder list with mating housings so the harness can be built. The board has been built, tested and works on the car.</p>
+ <div class="src">
+  <div>
+   <h3>How I sourced it</h3>
+   <ol class="steps">
+    <li><b>Select by function.</b> Voltage rating against the supply, a package the assembly house can place, and a fail-safe default state for anything that moves the car.</li>
+    <li><b>Match to the assembler.</b> Mapped every SMD part to an LCSC number. A review caught wrong numbers in the Rev B/C BOM, so I regenerated it from the schematic and checked each one on jlcpcb.com.</li>
+    <li><b>Fix what review finds.</b> Revisions D and E corrected part-level faults (below).</li>
+    <li><b>Split hand-solder parts.</b> JST XH connectors and Nucleo headers are listed with their XHP housings and SXH contacts so the harness can be crimped.</li>
+   </ol>
+  </div>
+  <figure><img src="media/vcu_reve_silkscreen.jpg" alt="Front silkscreen preview of the Rev E VCU shield showing connector labels and component designators" loading="lazy"><figcaption>Rev E front silkscreen: connectors J1–J11 around the edge.</figcaption></figure>
+ </div>
+
+ <details><summary>Key ICs on the board and why I chose them</summary>
+ <div class="scroll"><table class="stack"><thead><tr><th>Ref</th><th>Part</th><th>LCSC</th><th>Why it was chosen</th></tr></thead><tbody>
+  <tr><td data-l="Ref">U1</td><td data-l="Part">TPS54202 buck, SOT-23-6</td><td data-l="LCSC">C191884</td><td data-l="Why it was chosen">12 V to 5 V logic rail in a tiny package</td></tr>
+  <tr><td data-l="Ref">U2</td><td data-l="Part">SN65HVD230 CAN transceiver</td><td data-l="LCSC">C12084</td><td data-l="Why it was chosen">3.3 V CAN to the Jetson</td></tr>
+  <tr><td data-l="Ref">U3</td><td data-l="Part">SN74AHCT125 quad buffer</td><td data-l="LCSC">C36365</td><td data-l="Why it was chosen">3.3 V to 5 V throttle outputs with a defined 0 V on reset</td></tr>
+  <tr><td data-l="Ref">U5</td><td data-l="Part">SN74LVC14A Schmitt inverter</td><td data-l="LCSC">C7663</td><td data-l="Why it was chosen">Cleans Hall, shutdown-loop and GO-button inputs</td></tr>
+  <tr><td data-l="Ref">U6</td><td data-l="Part">TCA9535 I²C I/O expander</td><td data-l="LCSC">C130204</td><td data-l="Why it was chosen">Operator panel, buzzer and mission inputs without using MCU pins</td></tr>
+  <tr><td data-l="Ref">U8</td><td data-l="Part">ISO7721 digital isolator</td><td data-l="LCSC">C366164</td><td data-l="Why it was chosen">Galvanic barrier between laptop USB and vehicle ground</td></tr>
+  <tr><td data-l="Ref">Q1–Q12</td><td data-l="Part">AO3400A N-MOSFET, 30 V</td><td data-l="LCSC">C20917</td><td data-l="Why it was chosen">One low-cost part for every brake, relay, buzzer and lamp driver</td></tr>
+ </tbody></table></div>
+ </details>
+
+ <h3>Part-level corrections from design review</h3>
+ <div class="fix">
+  <div><strong>Rev D · sneak path</strong><p>The precharge path let current flow from ground through a MOSFET body diode, clamping the E-stop line at −1.4 V. I added a B5819W Schottky in series with an SMAJ10CA TVS.</p></div>
+  <div><strong>Rev D · voltage margin</strong><p>The AO3400A drains saw about 30–32 V against a 30 V rating. Changing the clamp to an SMAJ10CA brought them down to about 25–28 V.</p></div>
+  <div><strong>Rev E · buffer current</strong><p>The throttle filter overloaded the buffer outputs. Moving to 1 kΩ / 10 nF kept the time constant near 10 µs and cut peak current from about 50 mA to 5 mA.</p></div>
+  <div><strong>Rev E · full scale</strong><p>The throttle couldn't reach full scale. Raising the divider from 10 kΩ to 100 kΩ took the output to 4.95 V.</p></div>
+  <div><strong>Rev E · defined states</strong><p>The steering lines floated during reset, so I added 100 kΩ pull-downs and the steering stays off until the firmware takes over.</p></div>
+ </div>
+
+ <h3>Parts I sourced for the car</h3>
+ <div class="scroll"><table class="stack"><thead><tr><th>Subsystem</th><th>Part</th><th>Why it was chosen</th></tr></thead><tbody>
+  <tr><td data-l="Subsystem">Low-level controller</td><td data-l="Part">ST NUCLEO-G474RE</td><td data-l="Why it was chosen">Three FDCAN peripherals, plus enough timers and ADC channels for two motor channels, steering and Hall capture</td></tr>
+  <tr><td data-l="Subsystem">Motor controllers</td><td data-l="Part">ZS-X11H (6–60 V, 16 A rated, 20 A peak)</td><td data-l="Why it was chosen">Analogue throttle with active-low direction and brake inputs, which suits a fail-safe interface</td></tr>
+  <tr><td data-l="Subsystem">Main contactor</td><td data-l="Part">Albright SW60A-22</td><td data-l="Why it was chosen">Picked from a shortlist for voltage margin. I rejected Durakool parts for having too little</td></tr>
+  <tr><td data-l="Subsystem">Pack current sensing</td><td data-l="Part">ACS758 Hall-effect sensor</td><td data-l="Why it was chosen">Isolated, linear analogue measurement of traction current into the VCU's ADC</td></tr>
+  <tr><td data-l="Subsystem">Steering angle</td><td data-l="Part">AS5600 magnetic encoder</td><td data-l="Why it was chosen">Contactless absolute angle over I²C, on its own port on the shield</td></tr>
+  <tr><td data-l="Subsystem">Protection and isolation</td><td data-l="Part">~60 A DC fuse, Anderson SB50 disconnect</td><td data-l="Why it was chosen">Fuse resized from the register's 150–200 A to match the BMS and connector ratings. Physical isolation for storage and service</td></tr>
+ </tbody></table></div>
+
+ <h3>Power analysis</h3>
+ <p>I reviewed and costed the team's 52-item component register across 8 subsystems, and sized the 10S10P traction system. The pack runs at 30–42 V, around 30 A continuous and 45 A peak, so pack-side parts need at least 50 V. That analysis showed the team's 30 A BMS was the limiting part against a 40 A peak load, and that the shortlisted buck modules (36 V input limit) couldn't run from the pack. I specified a 60 V-input converter for the next revision and resized the main fuse to about 60 A. Of the battery options I evaluated, I rejected an 8S-only BMS and 12 V-only packs for a 10S system.</p>
+ 
+</div></section>
+
+<section id="experience"><div class="w">
+ <h2>Experience and education</h2>
+ <div class="xp"><div class="meta">July 2026 – present</div><div><h3>Technical Director, Formula Student AI</h3><p>Leeds Gryphon Racing. Leading the technical side of the autonomous car across hardware and software, ahead of the competition at Silverstone in May 2027 (see projects above).</p></div></div>
+ <div class="xp"><div class="meta">Oct 2024 – May 2025</div><div><h3>Research Assistant, University of Leeds</h3><p>Supported a study into why students use mitigating-circumstances forms. Collected and analysed data from 200+ forms, feeding policy recommendations on student support.</p></div></div>
+ <div class="xp"><div class="meta">Sept 2024 – July 2027</div><div><h3>BEng Mechatronics &amp; Robotics Engineering, University of Leeds</h3><p>Predicted First-Class Honours, with averages of 75%+ in Years 1 and 2. Modules include Power Electronics, Electric Machines, Control Systems, Robotic Manipulators, Electronic Circuits &amp; System Design, Embedded Systems Project, Machine Learning, and Integrated Design &amp; Manufacture.</p></div></div>
+ <div class="xp"><div class="meta">Dec 2025 – present</div><div><h3>Member, NVIDIA 6G Developer Program</h3><p>Self-directed programme. GPU-accelerated link-level radio simulation with NVIDIA Sionna (channel models, MIMO, ML-based receivers), and site-specific RF modelling with Aerial Omniverse Digital Twin.</p></div></div>
+</div></section>
+
+<section id="skills"><div class="w">
+ <h2>Skills</h2>
+ <div class="sk">
+  <div><h3>Electronics and embedded</h3><p>Component selection and BOM management (JLCPCB / LCSC), KiCad 9.0 PCB design (two- and four-layer), STM32 in C/C++ (Mbed Studio), CAN and UART, analogue design (active filters, linear supplies), LTspice, PLECS, power budgeting</p></div>
+  <div><h3>Robotics and control</h3><p>ROS 2, Gazebo, FastSLAM / EKF, MPPI control, YOLO + lidar perception, NVIDIA Jetson, PID and state-machine control, MATLAB/Simulink, Simscape</p></div>
+  <div><h3>Mechanical and CAD</h3><p>SolidWorks, Fusion, AutoCAD MEP, Revit MEP</p></div>
+  <div><h3>Project management</h3><p>PMI CAPM (in progress)</p></div>
+  <div><h3>Software and data</h3><p>Python (NumPy, pandas, scikit-learn, PyTorch, Matplotlib, Streamlit), C++, CUDA, Git and GitHub review workflow, Linux / WSL2, Docker, NVIDIA Sionna and Aerial, Excel with VBA</p></div>
+ </div>
+</div></section>
+
+<footer id="contact"><div class="w">
+ <h2>Contact</h2>
+ <p style="color:#c9d6e6;max-width:60ch">Open to graduate roles from 2027 in robotics, embedded electronics, EV and autonomous systems.</p>
+ <div class="row"><a class="btn" href="mailto:aelkordy2006@hotmail.com">aelkordy2006@hotmail.com</a><a class="btn o" href="https://www.linkedin.com/in/abdulrahman-elkordy-b95928261/">LinkedIn</a><a class="btn o" href="https://github.com/Silverash-i8">GitHub</a></div>
+ <p class="meta" style="color:#9fb3cc;margin-top:28px">© 2026 Abdulrahman Elkordy</p>
+</div></footer>
+</body>
+</html>
